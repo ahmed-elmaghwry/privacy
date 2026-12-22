@@ -32,6 +32,12 @@ We value your trust in providing us your Personal Information, thus we are striv
 Children’s Privacy
 This Services do not address anyone under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
 
+Facebook Login
+If you sign in with Facebook, we receive your name, profile picture and email address from Facebook. We use them only to create and manage your Shoghly account. We do not sell this data.
+
+Deleting Your Data
+You can request deletion of your account and data at any time using this form: https://docs.google.com/forms/d/e/1FAIpQLSf_DnmuLb2RJY1f7hYle7OP2r_X4K65ibyO3wf9nJ4q-Qz88g/viewform or by emailing shoghlyapp@gmail.com.
+
 Changes to This Privacy Policy
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.
 
